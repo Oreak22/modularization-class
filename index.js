@@ -4,7 +4,7 @@ const port = 4444;
 const mongoose = require("mongoose");
 const ejs = require("ejs");
 const dbURL =
-  "mongodb+srv://<username>:<db_password>@cluster0.lvt57qr.mongodb.net/?appName=Cluster0";
+  "mongodb+srv://<put_username>:<put_password>@cluster0.lvt57qr.mongodb.net/?appName=Cluster0";
 const userRoute = require("./routes/user.route");
 
 app.use(express.json());
